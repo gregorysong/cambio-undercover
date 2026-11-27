@@ -1,4 +1,3 @@
-# cambio-undercover
 # Cambio: Undercover
 
 A four-player memory and strategy card game developed using Python and Tkinter. Players compete to achieve the lowest total card value while using special abilities, memorizing hidden cards, and pursuing secret objectives.
