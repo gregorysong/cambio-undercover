@@ -28,7 +28,7 @@ Make sure Python 3 is installed on your computer.
 Download or clone this repository and run:
 
 ```bash
-python cambio.py
+python cambio_undercover.py
 ```
 
 No additional third-party packages are required with a standard Python installation that includes Tkinter.
